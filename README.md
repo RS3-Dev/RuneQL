@@ -1,3 +1,5 @@
+When reporting bugs check the [known issues page](known_issues.md) first. Then if your issue has not already been reported, [report it here](https://github.com/RS3-Dev/RuneQL/issues).
+
 # RuneQL
 
 RuneQL gives RuneScape client plugins a shared item catalog and query API. It combines item names from the client with bundled categories and attributes, so plugins can search by name, item identity, and item details.
